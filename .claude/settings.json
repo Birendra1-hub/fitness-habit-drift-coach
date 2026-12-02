@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python board/rebuild_board.py*)",
+      "Write(board/board.csv)",
+      "Write(board/weekly-board.md)",
+      "Write(drafts/draft-1.md)",
+      "Write(drafts/draft-2.md)",
+      "Edit(memory/process.md)"
+    ],
+    "ask": [
+      "Edit(memory/calibration.md)",
+      "Write(memory/calibration.md)"
+    ],
+    "deny": [
+      "Write(logs/**)",
+      "Edit(logs/**)",
+      "Write(context/**)",
+      "Edit(context/**)",
+      "Write(templates/**)",
+      "Edit(templates/**)",
+      "WebFetch",
+      "WebSearch"
+    ]
+  }
+}

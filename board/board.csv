@@ -1,0 +1,5 @@
+week_start,week_end,habit,category,days_logged,target_sum,actual_sum,completion_pct,prev_completion_pct,wow_delta_pct,max_miss_streak,miss_dates,missing_dates,status,severity
+2026-11-23,2026-11-29,study_block,study,6,4.0,2.0,50.0,n/a,n/a,2,2026-11-24;2026-11-25,2026-11-26,Reset Needed,3
+2026-11-23,2026-11-29,workout,fitness,6,4.0,3.0,75.0,n/a,n/a,1,2026-11-27,2026-11-26,Mild Drift,2
+2026-11-23,2026-11-29,sleep_hours,health,6,42.0,43.9,104.5,n/a,n/a,1,2026-11-25,2026-11-26,On Track,1
+2026-11-23,2026-11-29,steps,fitness,6,48000.0,52100.0,108.5,n/a,n/a,1,2026-11-25;2026-11-29,2026-11-26,On Track,1

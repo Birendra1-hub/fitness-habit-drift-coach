@@ -1,0 +1,25 @@
+date,category,habit,target,actual,note
+2026-11-23,fitness,workout,1,1,upper body strength 45 min
+2026-11-23,fitness,steps,8000,9120,walked to campus
+2026-11-23,health,sleep_hours,7,7.2,
+2026-11-23,study,study_block,1,1,lit review 90 min
+2026-11-24,fitness,workout,1,1,30 min run
+2026-11-24,fitness,steps,8000,8450,
+2026-11-24,health,sleep_hours,7,7.0,
+2026-11-24,study,study_block,1,0,TA grading ran long
+2026-11-25,fitness,workout,0,0,planned rest day
+2026-11-25,fitness,steps,8000,7600,packing for travel
+2026-11-25,health,sleep_hours,7,6.8,early flight prep
+2026-11-25,study,study_block,1,0,travel day
+2026-11-27,fitness,workout,1,0,tired after travel - skipped
+2026-11-27,fitness,steps,8000,8800,walked around town with family
+2026-11-27,health,sleep_hours,7,7.5,
+2026-11-27,study,study_block,0,0,not planned
+2026-11-28,fitness,workout,1,1,lower body strength 40 min
+2026-11-28,fitness,steps,8000,10230,
+2026-11-28,health,sleep_hours,7,8.1,
+2026-11-28,study,study_block,0,0,not planned
+2026-11-29,fitness,workout,0,0,planned rest day
+2026-11-29,fitness,steps,8000,7900,return travel
+2026-11-29,health,sleep_hours,7,7.3,
+2026-11-29,study,study_block,1,1,project draft 60 min
